@@ -82,9 +82,9 @@ Quick Deploy:
 3. Admin Dashboard: Deploy to Vercel
 
 ## Deployment Links
-User Dashboard: [To be added after deployment]
-Admin Dashboard: [To be added after deployment]
-Backend API: [To be added after deployment]
+- User Dashboard: https://rating-prediction-user-dashboard-ab.vercel.app/
+- Admin Dashboard: https://rating-prediction-admin-dashboard.vercel.app/
+- Backend API: [To be added after deployment]
 
 ## Report
 See REPORT.md for detailed approach, design decisions, and results.
